@@ -4,6 +4,10 @@
 
 This repository contains the single-point calling code extracted from our protein/RNA energy evaluation. Each entry reads one all-atom structure, attaches the matching ASE calculator, and requests its potential energy. It does not run molecular dynamics, optimize geometries, calculate benchmark statistics, or download model weights.
 
+## Evaluated structures
+
+The repository also includes [all 240 evaluated conformers](data/README.md): 20 all-atom PDB structures for each of eight main protein systems, three RNA systems, and the separate 1K43 case study. The [structure index](data/conformers.csv) records charges, spin multiplicities, atom counts, original conformer IDs, and file checksums. The structures occupy 4.17 MB in total. QM/MLIP energy tables and model weights are not included.
+
 ## Run one model
 
 Use Python **3.12 or later**, from the repository root, inside the model's own software environment:

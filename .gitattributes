@@ -2,3 +2,6 @@
 *.py text eol=lf
 *.patch text eol=lf
 *.patch -whitespace
+
+# Preserve original PDB bytes, column padding and checksums.
+data/structures/**/*.pdb -text -whitespace

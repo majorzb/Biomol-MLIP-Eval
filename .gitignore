@@ -19,3 +19,6 @@ outputs/
 *.extxyz
 .env
 .env.*
+
+# Public frozen evaluation inputs only.
+!data/structures/**/*.pdb
